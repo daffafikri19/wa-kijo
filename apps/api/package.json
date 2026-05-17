@@ -7,9 +7,9 @@
     "node": ">=22.0.0"
   },
   "scripts": {
-    "dev": "pnpm --filter @wa-kijo/shared --filter @wa-kijo/db build && dotenv -e ../../.env -- nest start --watch --builder swc",
-    "build": "nest build",
-    "start": "node dist/main.js",
+    "dev": "node init && pnpm --filter @wa-kijo/shared --filter @wa-kijo/db build && dotenv -e ../../.env -- nest start --watch --builder swc",
+    "build": "node init && nest build",
+    "start": "node init && node dist/main.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
